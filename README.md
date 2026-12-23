@@ -266,8 +266,8 @@ Netflix-Content-Analysis-Dashboard/
 
 **Surajit Patra**
 
-- LinkedIn: www.linkedin.com/in/surajit-patra-709b24269
-- Gmail: surajitpatra.official@gmail.com
+- LinkedIn: https://www.linkedin.com/in/shuvamoy-pradhan-025aa027b?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- Gmail: shuvamoypradhan58@gmail.com
 
 ---
 
